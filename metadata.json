@@ -1,0 +1,7 @@
+{
+  "name": "CashFlow Autopilot",
+  "description": "AI-powered financial operations and cash flow risk management platform for Indian SMEs",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
